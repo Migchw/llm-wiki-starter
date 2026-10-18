@@ -1,7 +1,7 @@
 ---
 type: index
 status: active
-updated: 2026-08-18
+updated: 2026-10-18
 ---
 
 # Ingest Queue
@@ -52,7 +52,7 @@ Raw จำนวนมากไม่ใช่ backlog ที่ต้องท�
 
 | Date | Raw source | Readable source note | Concepts / thesis updated |
 |---|---|---|---|
-|  |  |  |  |
+| 2026-10-18 | [[20261018_ssrn-3247865_cbcdf39c58989d19_6d5f4323a38b81f5]] | [[20180817_151-trading-strategies]] | [[alpha-combos-and-signal-aggregation]] |
 
 ## Deferred / rejected
 

@@ -264,7 +264,7 @@ class VaultLinter:
         resolved_outbound = defaultdict(set)
 
         for src, raw_targets in self.outbound_links.items():
-            is_template = '04-Schema/Templates/' in src or src.startswith('COURSE-PRESENTATION')
+            is_template = '04-Schema/Templates/' in src or src.startswith('COURSE-PRESENTATION') or src.startswith('01-Raw/')
             
             for target_str, line_no in raw_targets:
                 # Ignore heading internal links e.g. [[#การเริ่มใช้ทีละระยะ]]
