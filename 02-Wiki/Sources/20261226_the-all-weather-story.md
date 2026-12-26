@@ -24,7 +24,7 @@ Portfolio ที่มีความเสี่ยงมากเกินไ�
 
 ## Key numbers to remember
 
-- All Weather ล่มสลาย? ตัวที่ใช้เป็นประวัติศาสตร์: เปิดใช้ในปี 1996 สำหรับ Ray Dalio's trust assets.
+- All Weather เริ่มใช้ในปี 1996 สำหรับสินทรัพย์ในทรัสต์ของ Ray Dalio.
 - Bridgewater เคยคิดสินทรัพย์ตาม 60% หุ้น / bonds other investments ในหลาย pension portfolio; หนึ่งทางเลือกจากแนวคิดนี้คือ leverage เพื่อทำให้ risk ระหว่างหุ้นและ bonds สมดุล.
 - ภาพสุดท้ายก้าวสู่การแบ่ง risk 25% ต่อช่อง growth/inflation ทั้ง 4 สภาพแวดล้อม.
 - Pension fund ลูกค้าคนที่สองเริ่ม All Weather ด้วย allocation $200 million.
