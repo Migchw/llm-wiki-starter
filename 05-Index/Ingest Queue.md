@@ -53,6 +53,7 @@ Raw จำนวนมากไม่ใช่ backlog ที่ต้องท�
 | Date | Raw source | Readable source note | Concepts / thesis updated |
 |---|---|---|---|
 | 2026-10-18 | [[20261018_ssrn-3247865_cbcdf39c58989d19_6d5f4323a38b81f5]] | [[20180817_151-trading-strategies]] | [[alpha-combos-and-signal-aggregation]] |
+| 2026-12-26 | [[20261226_bridgewater-associates-all-weather-story-jan-2012_26b0caff4fe21d64_32367f071822b7bd]] | [[20261226_the-all-weather-story]] | [[risk-parity-environmental-balancing]], [[bridgewater-associates]], [[ray-dalio]] |
 
 ## Deferred / rejected
 
